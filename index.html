@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORVEX | جهازك. على مزاجك.</title>
+<meta name="description" content="ORVEX واجهة ألعاب كاملة لويندوز بالعربي: سطح مكتب حي، مكتبة ألعاب، جيم مود، ودراع البلايستيشن في ألعابك.">
+<link rel="canonical" href="https://mhmdalzyt552-stack.github.io/orvex/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mhmdalzyt552-stack.github.io/orvex/">
+<meta property="og:title" content="ORVEX | جهازك. على مزاجك.">
+<meta property="og:description" content="ORVEX واجهة ألعاب كاملة لويندوز بالعربي.">
+<meta property="og:image" content="https://mhmdalzyt552-stack.github.io/orvex/assets/library.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07050f">
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+<header class="bar">
+  <a class="brand" href="#top"><img src="assets/logo.svg" alt="">ORVEX</a>
+  <nav>
+    <a href="#desktop">سطح المكتب</a>
+    <a href="#apps">البرامج</a>
+    <a href="#game">الجيم مود</a>
+    <a href="#pad">الدراع</a>
+    <a class="btn small" href="#get">التحميل</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <img class="nogl" src="assets/logo.svg" alt="">
+  <div class="hero-text">
+    <h1><span>جهازك.</span> <span class="grad">على مزاجك.</span></h1>
+    <p>ORVEX واجهة ألعاب كاملة لويندوز، بالعربي من أول زرار لآخر زرار.</p>
+    <div class="cta">
+      <a class="btn" href="#desktop">شوفها وهي شغالة</a>
+      <a class="btn ghost" href="#get">التحميل</a>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"></div>
+</section>
+
+<!-- the desktop, standing up and coming apart as you scroll -->
+<section class="scene" id="desktop">
+  <div class="stick">
+    <div class="captions">
+      <div class="cap on"><h2>سطح مكتب <span class="grad">حي</span></h2><p>خلفيات بتتحرك، وساعة على مزاجك.</p></div>
+      <div class="cap"><h2>شريط <span class="grad">بشكلك</span></h2><p>كلاسيك، أو Liquid Glass، أو أيقونات بس، وبيتحرك بنعومة.</p></div>
+      <div class="cap"><h2>كل حاجة <span class="grad">قدامك</span></h2><p>قايمة ابدأ: برامجك وإعداداتك والصوت والنت في مكان واحد.</p></div>
+      <div class="cap"><h2>مزيكتك <span class="grad">بتنزلك</span></h2><p>كارت بياخد ألوانه من الأغنية، ومستخبي فوق الشاشة لحد ما تعوزه.</p></div>
+    </div>
+    <div class="stage">
+      <div class="device" id="device">
+        <img class="wall" src="assets/wall0.webp" alt="سطح مكتب ORVEX">
+        <img class="l clock" src="assets/clock3.webp" alt="">
+        <img class="l dock" src="assets/dock.webp" alt="شريط المهام">
+        <img class="l start" src="assets/start.webp" alt="قايمة ابدأ">
+        <img class="l music" src="assets/music.webp" alt="كارت المزيكا">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="apps" id="apps">
+  <div class="head rv"><h2>برامج <span class="grad">ORVEX</span></h2><p>ملفات، تقويم، منبه، حالة الجهاز، إعدادات. اسحب عشان تلفّهم.</p></div>
+  <div class="ring-wrap" id="ringWrap">
+    <div class="ring" id="ring">
+      <figure><img src="assets/files.webp" alt="الملفات"><figcaption>الملفات</figcaption></figure>
+      <figure><img src="assets/calendar.webp" alt="التقويم"><figcaption>التقويم</figcaption></figure>
+      <figure><img src="assets/sysinfo.webp" alt="حالة الجهاز"><figcaption>حالة الجهاز</figcaption></figure>
+      <figure><img src="assets/settings.webp" alt="الإعدادات"><figcaption>الإعدادات</figcaption></figure>
+      <figure><img src="assets/alarm.webp" alt="المنبه"><figcaption>الساعة والمنبه</figcaption></figure>
+      <figure><img src="assets/gamebar.webp" alt="شريط الألعاب"><figcaption>شريط الألعاب</figcaption></figure>
+    </div>
+  </div>
+  <div class="ring-nav"><button type="button" data-turn="1" aria-label="السابق">›</button><button type="button" data-turn="-1" aria-label="التالي">‹</button></div>
+</section>
+
+<section class="game" id="game">
+  <div class="wall3d" aria-hidden="true"><div class="plane" id="plane"></div></div>
+  <div class="game-inner">
+    <div class="head rv"><h2>زرار واحد. <span class="grad">وتبدأ اللعب.</span></h2><p>دوس زرار PS أو Xbox في الدراع: مشهد سينمائي، وبعده مكتبة ألعابك.</p></div>
+    <ol class="steps">
+      <li class="rv"><b>١</b><h3>المشهد</h3><p>ألعابك بتلف قدامك، والدراع بيهتز مع المزيكا.</p></li>
+      <li class="rv"><b>٢</b><h3>ORVEX Boost</h3><p>أعلى أداء، والإشعارات ساكتة. ولما تخلص كل حاجة بترجع زي ما كانت.</p></li>
+      <li class="rv"><b>٣</b><h3>المكتبة</h3><p>ألعاب Steam وEpic وRockstar والفولدرات، ببوستراتها وتريلراتها لوحدها.</p></li>
+    </ol>
+    <div class="tilt big rv"><img src="assets/library.webp" alt="مكتبة الألعاب"></div>
+  </div>
+</section>
+
+<section class="pad" id="pad">
+  <div class="pad-art rv">
+    <div class="eq" id="eq" aria-hidden="true"></div>
+    <div class="tilt phone" id="shaker"><img src="assets/pad.webp" alt="التحكم السريع"></div>
+  </div>
+  <div class="pad-text rv">
+    <h2>دراع <span class="grad">البلايستيشن</span></h2>
+    <p>ORVEX بيشغّله في ألعاب الكمبيوتر، والألعاب تشوفه PlayStation أو Xbox زي ما تختار.</p>
+    <ul>
+      <li>زرار Home: ضغطة تفتح، ضغطتين يقفلوا</li>
+      <li>تحكم سريع فوق اللعبة: صوت، أغاني، لقطة، وتصوير فيديو</li>
+      <li>اهتزاز مع المزيكا</li>
+    </ul>
+    <button class="btn" type="button" id="beat">شغّل الإيقاع</button>
+  </div>
+</section>
+
+<section class="walls" id="walls">
+  <div class="head rv"><h2>خلفيات <span class="grad">بتتنفس</span></h2><p>خلفيات حية معمولة بالمعادلات، وتقدر تحط فيديو من عندك.</p></div>
+  <div class="grid">
+    <div class="tilt rv"><img loading="lazy" src="assets/wall0.webp" alt="شفق"></div>
+    <div class="tilt rv"><img loading="lazy" src="assets/wall1.webp" alt="ثقب أسود"></div>
+    <div class="tilt rv"><img loading="lazy" src="assets/wall2.webp" alt="سديم"></div>
+    <div class="tilt rv"><img loading="lazy" src="assets/wall3.webp" alt="غابة"></div>
+    <div class="tilt rv"><img loading="lazy" src="assets/wall4.webp" alt="بحر"></div>
+    <div class="tilt rv"><img loading="lazy" src="assets/wall5.webp" alt="أهرامات"></div>
+    <div class="tilt rv"><img loading="lazy" src="assets/wall6.webp" alt="مطر"></div>
+    <div class="tilt rv"><img loading="lazy" src="assets/wall7.webp" alt="حرير"></div>
+  </div>
+</section>
+
+<section class="clocks">
+  <div class="head rv"><h2>ساعة <span class="grad">على مزاجك</span></h2><p>ستة أشكال، وبتغيّرها بضغطة.</p></div>
+  <div class="clock-stage rv"><img id="clockImg" src="assets/clock0.webp" alt="شكل الساعة"></div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section class="get" id="get">
+  <div class="get-text rv">
+    <h2>تسطيب في <span class="grad">دقيقة</span></h2>
+    <p>ملف SETUP واحد، لمستخدم ويندوز بتاعك، وتشيله في أي وقت.</p>
+    <button class="btn" type="button" disabled>التحميل قريبًا</button>
+    <small>ويندوز 10 أو 11 (64 بت)</small>
+  </div>
+  <div class="tilt rv"><img loading="lazy" src="assets/setup.webp" alt="شاشة التسطيب"></div>
+</section>
+
+</main>
+
+<footer><img src="assets/logo.svg" alt=""><strong>ORVEX</strong><span>جهازك. على مزاجك.</span></footer>
+
+<script src="app.js"></script>
+</body>
+</html>
